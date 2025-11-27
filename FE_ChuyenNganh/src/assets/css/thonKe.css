@@ -1,0 +1,287 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color:rgba(232, 240, 255, 1) ;
+    font-family: 'Inter', sans-serif;
+    font-weight: normal;
+}
+ 
+ /* ////////phần đầu trang////////// */
+
+
+ html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden; /* Ngăn cuộn ngang */
+}
+
+/* ------------------------------------------- */
+/* --- CẤU HÌNH HEADER (.head) --- */
+/* ------------------------------------------- */
+
+.head {
+    /* Đảm bảo dính sát mép trên */
+    position: sticky; /* Hoặc fixed, tùy vào yêu cầu cuộn */
+    top: 0;
+    left: 0;
+    
+    /* Đảm bảo rộng full màn hình */
+    width: 100%; 
+    
+    height: 57px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    
+    /* Đảm bảo nội dung không bị trôi dưới header */
+    z-index: 100; 
+}
+.head-trai{
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    gap: 10px;
+}
+.head-trai-logo{
+    height: 45px;
+    width: 45px;
+    display: flex;
+    align-items: center;
+
+}
+.head-trai-text{
+    font-family: 'Righteous', sans-serif;
+    font-size: 25px;
+    color:#1C3C92 ;
+    opacity: 0.8;
+}
+.head-phai{
+    margin-left: auto;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+.head-phai-text{
+     font-family: 'Poppins', sans-serif;
+    color: #1C3C92;
+    opacity: 0.75;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.head-phai-avata{
+    width: 35px;
+    height: 35px;
+}
+
+
+
+/* ////////phần thân trang////////// */
+/* --- 2. BỐ CỤC DASHBOARD (MỚI) --- */
+.dashboard-body {
+  display: grid;
+  /* Chia 2 cột: Sidebar (tự động) và Main (1fr - chiếm hết) */
+  grid-template-columns: auto 1fr; 
+  gap: 20px;
+  
+  max-width: 1200px; /* (Kích thước tùy chỉnh) */
+  margin: 20px auto;
+  padding: 0 16px 50px 16px;
+}
+
+/* 2.1. SIDEBAR (MỚI) */
+.dashboard-sidebar {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 4px 4px 10px 0 rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  width: 220px; /* (Kích thước từ code gốc) */
+  height: fit-content; /* Chiều cao vừa đủ nội dung */
+}
+
+.sidebar-title {
+  font-size: 25px;
+  text-align: center;
+  color: #4963a8;
+  margin: 0 0 20px 0;
+}
+
+.sidebar-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Khoảng cách giữa các mục */
+}
+
+.sidebar-link {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: #4963a8;
+  text-decoration: none;
+  padding: 9px 10px;
+  border-radius: 20px;
+  background: #e8f0ff;
+  text-align: center;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.sidebar-link:hover {
+  background: #d4e3ff;
+}
+
+/* Mục "Tổng quát" được active */
+.sidebar-link.active {
+  background: #fff3e2;
+  color: #c99344;
+  font-weight: 700;
+}
+
+
+
+
+/* Lưới nội dung chính (MỚI) */
+.dashboard-grid {
+  display: grid;
+  /* Tạo 2 cột bằng nhau */
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 20px;
+}
+
+/* Thẻ thống kê (MỚI) */
+.stat-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 4px 4px 10px 0 rgba(0, 0, 0, 0.1);
+  padding: 10px 15px;
+  height: 66px; /* (Giữ chiều cao gốc) */
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.stat-card__label {
+  font-size: 18px;
+  color: #4963a8;
+  font-weight: 600;
+}
+
+.stat-card__value {
+  background: #e8f0ff;
+  border-radius: 20px;
+  padding: 6px 20px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #000;
+  width: 155px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0; /* Không bị co lại */
+}
+
+.stat-card__value--highlight {
+  color: #000; /* (Code gốc là $100 màu đen) */
+}
+
+/* Thẻ dropdown tháng (MỚI) */
+.stat-card__select {
+  font-size: 15px;
+  font-weight: 600;
+  color: #000;
+  cursor: pointer;
+  background-color: #e8f0ff;
+  border-radius: 20px;
+  padding: 10px 15px;
+  border: 2px solid #e8f0ff; 
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%2M/svg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%234963A8%22%20d%3D%22M287%2069.4a17.6%2017.6%0%200%200-13-5.4H18.4c-5%200-9.3%201.8-13%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2013l128%20128c3.5%203.5%207.8%205.4%2013%205.4s9.4-1.8%2013-5.4l128-128c3.5-3.5%205.4-7.8%205.4-13%200-5-1.8-9.4-5.4-13z%22%2F%3E%3C%2Fsvg%3E');
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 10px;
+  padding-right: 35px;
+  width: 155px;
+  height: 45px;
+}
+.stat-card__select:focus {
+  outline: none;
+  border-color: #4963a8;
+}
+
+/* Thẻ Biểu đồ (MỚI) */
+.card { /* Kiểu thẻ chung, tái sử dụng */
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 4px 4px 10px 0 rgba(0, 0, 0, 0.15);
+  padding: 25px;
+}
+
+.chart-card {
+  /* Chỉ định thẻ này chiếm 2 cột */
+  grid-column: 1 / -1; 
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.card__title {
+  font-size: 25px;
+  text-align: center;
+  color: #4963a8;
+  margin: 0;
+}
+
+.chart-card__image {
+  width: 100%;
+  max-width: 575px;
+  height: auto;
+  object-fit: cover;
+}
+
+
+/* --- RESPONSIVE --- */
+@media (max-width: 992px) {
+  /* Xếp sidebar và main chồng lên nhau */
+  .dashboard-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Ẩn menu chữ trên di động */
+  .header-nav ul {
+    display: none;
+  }
+  
+  /* Xếp 2 cột thẻ thống kê chồng lên nhau */
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+    gap: 10px;
+  }
+  .stat-card__value,
+  .stat-card__select {
+    width: 100%;
+    text-align: center;
+  }
+}

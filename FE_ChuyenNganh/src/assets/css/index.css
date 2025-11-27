@@ -1,0 +1,753 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+ 
+ /* ////////phần đầu trang////////// */
+ html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden; /* Ngăn cuộn ngang */
+}
+
+/* ------------------------------------------- */
+/* --- CẤU HÌNH HEADER (.head) --- */
+/* ------------------------------------------- */
+
+.head {
+    /* Đảm bảo dính sát mép trên */
+    position: sticky; /* Hoặc fixed, tùy vào yêu cầu cuộn */
+    top: 0;
+    left: 0;
+    
+    /* Đảm bảo rộng full màn hình */
+    width: 100%; 
+    
+    height: 57px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    
+    /* Đảm bảo nội dung không bị trôi dưới header */
+    z-index: 100; 
+}
+
+.head-trai{
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    gap: 10px;
+}
+.head-trai-logo{
+    height: 45px;
+    width: 45px;
+    display: flex;
+    align-items: center;
+
+}
+.head-trai-text{
+    font-family: 'Righteous', sans-serif;
+    font-size: 25px;
+    color:#1C3C92 ;
+    opacity: 0.8;
+}
+.head-phai{
+    margin-left: auto;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+.head-phai-text{
+     font-family: 'Poppins', sans-serif;
+    color: #1C3C92;
+    opacity: 0.75;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.head-phai-avata{
+    width: 35px;
+    height: 35px;
+}
+
+
+/* ////////phần GIOI THIEU////////// */
+
+.gioi-thieu{
+    width: 100%;
+    height: 600px;
+   
+    overflow: hidden;
+    position: relative;
+}
+.gioi-thieu-bacgroud{
+    width: 100%;
+    height: auto;
+    background-image: url(./img/backgrounddangky.jpg);
+    position: absolute;
+    background-position: center;
+    top: -75px;
+    z-index: -1;
+    
+}
+.gioi-thieu-nd{
+    margin-top: 100px;
+    margin-left: 100px;
+   
+}
+.gioi-thieu-nd-td1{
+    font-family: 'Inter', sans-serif;
+    font-size: 48px;
+    color: #FFFFFF;
+    font-weight: bold;
+    text-shadow: 0 4px 8px rgba(255, 255, 255, 0.25);
+}
+.gioi-thieu-nd-td2{
+    font-family: 'Inter', sans-serif;
+    font-size: 48px;
+    color: rgba(151, 179, 255, 1);
+    font-weight: bold;
+    text-shadow: 0 4px 8px rgba(255, 255, 255, 0.25);
+}
+.gioi-thieu-nd-tq{
+    width: 692px;
+    font-family: 'Inter', sans-serif;   
+    font-size: 25px;
+    color: rgba(255, 255, 255, 0.65);
+}
+.gioi-thieu-nut{
+    display: flex;
+    gap: 20px;
+}
+.gioi-thieu-xem{
+    width: 211px;
+    height: 64px;
+    background-color:rgba(28, 60, 146, 1) ;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;   
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+    box-shadow:0 4px 20px  rgba(255, 255, 255, 0.25);
+}
+
+.gioi-thieu-xem:hover{
+    scale: 1.025;
+    box-shadow: #4963a8 0px 8px 15px 0px;
+    
+    transition: all 0.3s ease;
+}
+
+.gioi-thieu-dungThu:hover{
+    scale: 1.025;
+    box-shadow: #4963a8 0px 8px 15px 0px;
+    
+    transition: all 0.3s ease;
+}
+
+.gioi-thieu-dungThu{
+    width: 211px;
+    height: 64px;
+    border: 2px solid #FFFFFF;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;   
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+    box-shadow:0 4px 20px  rgba(255, 255, 255, 0.25);
+}
+
+
+
+
+/* CAC KHOA HOC */
+
+.cacKhoaHoc{
+    width: 100%;
+    height: 777px;
+    overflow: hidden;
+}
+.cacKhoaHoc-td{
+    width: 100%;
+    font-size: 40px;
+    text-align: center;
+    margin-top: 80px;
+    font-family: 'Inter', sans-serif;   
+    font-weight: bold;
+}
+.cacKhoaHoc-td2{
+    width: 100%;
+    font-size: 20px;
+    text-align: center;
+    font-family: 'Inter', sans-serif;   
+    color: rgba(75, 85, 99, 1);
+}
+.cacKhoaHoc-nd{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 70px;
+}
+.cacKhoaHoc-nd-box{
+    width: 284px;
+    height: 406px;
+    background-color: #F3F4F6;
+    border-radius: 16px;
+    box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+
+}
+.cacKhoaHoc-nd-box-khunganh{
+    width: 100%;
+    height: 192px;
+    background-color: green;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    justify-content: center;
+}
+.cacKhoaHoc-nd-box-anh{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+}
+.cacKhoaHoc-nd-khung{
+    width: 95%;
+    height: 30px;
+    overflow: hidden;
+     margin: 0 auto;
+     display: flex;
+    align-items: center;
+    margin-top: 20px;
+    
+}
+.cacKhoaHoc-nd-level{
+    width: 150px;
+
+    height: 30px;
+    background-color:rgba(202, 216, 253, 1) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    color: rgba(28, 60, 146, 1);
+    border-radius: 50px;
+   
+}
+.cacKhoaHoc-nd-gia{
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    color: #FFB347;
+    margin-left: auto;
+    margin-right: 5px;
+}
+.cacKhoaHoc-nd-box-tenkh{
+    font-size: 20px;
+    color: black;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    margin-left: 5%;
+    
+}
+
+.cacKhoaHoc-nd-box-tenGv{
+    font-size: 14px;
+    color: rgba(75, 85, 99, 1);
+    font-family: 'Inter', sans-serif;
+    
+    margin-left: 5%;
+}
+.cacKhoaHoc-nd-box-nut{
+    width: 260px;
+    height: 48px;
+    background-color: rgba(28, 60, 146, 1);
+    margin: 0 auto;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.cacKhoaHoc-nd-box-nut:hover{
+    scale: 1.025;
+    box-shadow: #4963a8 0px 8px 15px 0px;
+    transition: all 0.3s ease;
+}
+
+/* --- BỔ SUNG CSS CHO DROP DOWN MENU --- */
+
+.head-profile-wrapper {
+    /* Quan trọng: Đây là container cha để định vị menu tuyệt đối */
+    position: relative; 
+    display: inline-block;
+    height: 35px; /* Chiều cao cố định của avatar */
+}
+
+.profile-dropdown-menu {
+    position: absolute;
+    top: 100%; /* Đặt menu ngay dưới avatar */
+    right: 0;
+    z-index: 1000; /* Đảm bảo menu nằm trên các nội dung khác */
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    min-width: 200px;
+    padding: 8px 0;
+    margin-top: 10px; /* Khoảng cách giữa avatar và menu */
+}
+
+.dropdown-item {
+    padding: 10px 15px;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    color: #1c3c92;
+    text-decoration: none;
+    display: block;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.dropdown-item:hover {
+    background-color: #f4f6fb;
+}
+
+.logout-button {
+    color: #e53e3e; /* Màu đỏ cho nút đăng xuất */
+    font-weight: bold;
+}
+
+.logout-button:hover {
+    background-color: #fee2e2;
+}
+
+.dropdown-separator {
+    height: 1px;
+    background-color: #e2e8f0;
+    margin: 5px 0;
+}
+/* --- KẾT THÚC BỔ SUNG CSS --- */
+
+/* //////LO TRINH/// */
+
+.lotrinh{
+    width: 100%;
+    height: 444px;
+    background-color: rgba(202, 216, 253, 0.2);
+    overflow: hidden;
+    
+}
+
+.lotrinh-td{
+    width: 100%;
+    font-size: 36px;
+    color: rgba(17, 24, 39, 1);
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    margin-top: 50px;
+}
+.lotrinh-td2{
+    width: 100%;
+    font-size: 20px;
+    color:rgba(75, 85, 99, 1);
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    
+    margin-top: 10px;
+}
+.lotrinh-nd{
+    width: 896px;
+    
+    border-bottom: 4px solid rgba(202, 216, 253, 1);
+    margin: 0 auto;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.lotrinh-nd-trong{
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: rgba(28, 60, 146, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    font-size: 25px;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+}
+.lotrinh-nd-cup{
+    width: 32px;
+    height: 32px;
+}
+.lotrinh-text{
+    width: 936px;
+    height: 10px;
+    font-family: 'Inter', sans-serif;
+   
+    margin: 0 auto;
+ 
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.lotrinh-text1{
+    font-size: 18px;
+    color: rgba(17, 24, 39, 1);
+    font-family: 'Inter', sans-serif;
+    text-align: center;
+}
+#loTring-html{
+    position: absolute;
+    top: 0px;
+    left: -15px;
+}
+
+#loTring-js{
+    position: absolute;
+    top: 0px;
+    left: 194px;
+}
+
+#loTring-php{
+    position: absolute;
+    top: 0px;
+    left: 43.3%;
+}
+
+#loTring-sql{
+    position: absolute;
+    top: 0px;
+    right: 194px;
+}
+#loTring-final{
+    position: absolute;
+    top: 0px;
+    right: -15px;
+}
+
+/* Container chính */
+/* ///////////CẢM NHẬN CỦA HỌC VIÊN///////////// */
+/* Thiết lập cơ bản cho trang */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f9fafb; /* Thêm màu nền nhạt cho dễ nhìn */
+}
+
+/* SECTION: Toàn bộ khối cảm nhận 
+  - Thay vì dùng <div> 1440px cố định, 
+    chúng ta cho nó rộng 100% và thêm padding.
+*/
+.testimonials {
+  width: 100%;
+  background: #fff;
+  /* top: 80px -> padding-top: 80px */
+  /* bottom: 80px (ước lượng) -> padding-bottom: 80px */
+  padding: 80px 0;
+  box-sizing: border-box; /* Giúp padding không ảnh hưởng width */
+}
+
+/* CONTAINER: Lớp bọc nội dung
+  - Thay thế cho .wrapper (width: 1280px; left: 80px)
+  - max-width: 1280px: Giữ chiều rộng tối đa
+  - margin: 0 auto: Tự động căn giữa
+  - padding: 0 24px: Tạo khoảng đệm 2 bên (thay cho left: 24px cũ)
+*/
+.testimonials__container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* HEADER: Tiêu đề của khối */
+.testimonials__header {
+  text-align: center;
+  /* Khoảng cách từ header (84px) đến card-list (148px) là 64px */
+  margin-bottom: 64px; 
+}
+
+.testimonials__title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 12px 0; /* (56px - 44px = 12px) */
+}
+
+.testimonials__subtitle {
+  font-size: 20px;
+  color: #4b5563;
+  margin: 0;
+}
+
+/* GRID: Lưới chứa các thẻ
+  - Dùng CSS Grid thay cho position: absolute
+  - grid-template-columns: repeat(3, 1fr): Tạo 3 cột bằng nhau
+  - gap: 32px: Tạo khoảng cách giữa các thẻ 
+    (421.33px - 389.33px = 32px)
+*/
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+/* CARD: Kiểu dáng cho mỗi thẻ cảm nhận */
+.testimonial-card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #f3f4f6;
+  box-shadow: 0px 4px 6px 0 rgba(0,0,0,0.05), 0px 10px 15px 0 rgba(0,0,0,0.05); /* Giảm nhẹ shadow */
+  /* left: 33px, top: 33px -> padding: 32px (làm tròn) */
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+/* HEADER CỦA THẺ: Chứa avatar và tên
+  - Dùng Flexbox để căn chỉnh 2 phần tử con
+*/
+.testimonial-card__header {
+  display: flex;
+  align-items: center; /* Căn giữa theo chiều dọc */
+  /* Khoảng cách từ avatar (48px) đến tên (left: 64px) là 16px */
+  gap: 16px;
+  /* Khoảng cách từ header (33px + 48px) đến body (105px) là 24px */
+  margin-bottom: 24px; 
+}
+
+.testimonial-card__avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%; /* 9999px -> 50% (chuẩn hơn) */
+  object-fit: cover; /* Đảm bảo ảnh không bị méo */
+}
+
+.testimonial-card__author-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+/* BODY CỦA THẺ: Chứa trích dẫn */
+.testimonial-card__body {
+  margin: 0; /* Reset margin mặc định của <blockquote> */
+}
+
+.testimonial-card__quote {
+  font-size: 16px;
+  color: #374151;
+  margin: 0; /* Reset margin mặc định của <p> */
+  line-height: 1.6; /* Thêm chiều cao dòng cho dễ đọc */
+}
+
+/* PHẦN QUAN TRỌNG: Làm cho web co giãn (Responsive)
+  - Khi màn hình có chiều rộng từ 992px trở xuống (máy tính bảng)
+*/
+@media (max-width: 992px) {
+  .testimonials__grid {
+    /* Chuyển 3 cột thành 1 cột */
+    grid-template-columns: 1fr;
+  }
+}
+
+/* - Khi màn hình có chiều rộng từ 768px trở xuống (điện thoại)
+*/
+@media (max-width: 768px) {
+  .testimonials {
+    padding: 40px 0; /* Giảm padding trên/dưới cho điện thoại */
+  }
+
+  .testimonials__header {
+    margin-bottom: 40px; /* Giảm khoảng cách */
+  }
+
+  .testimonials__title {
+    font-size: 28px; /* Giảm cỡ chữ tiêu đề */
+  }
+
+  .testimonials__subtitle {
+    font-size: 18px; /* Giảm cỡ chữ phụ đề */
+  }
+}
+
+
+/* 
+///////////ĐOẠN CUỐI///////////// */
+
+/* Toàn bộ Footer */
+.site-footer {
+  background: #1c3c92;
+  color: #cad8fd;
+  padding: 60px 0;
+  font-size: 16px;
+}
+
+/* Lớp bọc căn giữa nội dung */
+.footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  
+  /* Chia footer thành 2 cột: Nội dung chính (1fr) và Mạng xã hội (auto) */
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: 48px; /* Khoảng cách giữa 2 cột */
+}
+
+/* Lưới 3 cột chứa thông tin (Brand, Courses, Company) */
+.footer-grid {
+  display: grid;
+  /* Cột brand (2fr) rộng hơn 2 cột nav (1fr) */
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 32px;
+}
+
+/* Cột 1: Thông tin thương hiệu */
+.footer-brand__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.footer-brand__logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+}
+
+.footer-brand__name {
+  font-size: 25px;
+  color: rgba(255, 255, 255, 0.9);
+  
+  font-family: 'Righteous', sans-serif;
+}
+
+.footer-brand__description {
+  margin: 0;
+  line-height: 1.6;
+  width: 384px;
+}
+
+
+
+.footer-nav__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0 0 20px 0;
+}
+
+.footer-nav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Khoảng cách giữa các mục menu */
+}
+
+.footer-nav__list a {
+  color: #cad8fd;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-nav__list a:hover {
+  color: #fff;
+}
+
+/* Cột Mạng xã hội */
+.footer-social {
+  /* Đường kẻ dọc phân cách */
+  border-left: 1px solid #4963a8;
+  padding-left: 48px;
+  height: 100%;
+}
+
+.social-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px; /* Khoảng cách giữa các icon */
+}
+
+.social-links a {
+  display: block;
+}
+
+.social-links svg path {
+  fill: #cad8fd;
+  transition: fill 0.2s ease;
+}
+
+.social-links a:hover svg path {
+  fill: #fff;
+}
+
+
+/* --- Cấu hình Responsive --- */
+
+/* Máy tính bảng (Tablet) */
+@media (max-width: 1024px) {
+  .footer-container {
+    /* Chuyển 2 cột (grid) thành 1 cột */
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .footer-social {
+    /* Bỏ đường kẻ dọc và padding */
+    border-left: none;
+    padding-left: 0;
+  }
+  
+  .social-links {
+    /* Chuyển icon từ dọc sang ngang */
+    flex-direction: row;
+    gap: 32px;
+  }
+}
+
+/* Điện thoại (Mobile) */
+@media (max-width: 768px) {
+  .footer-grid {
+    /* Chuyển 3 cột (grid) thông tin thành 1 cột */
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .site-footer {
+    padding: 40px 0; /* Giảm padding trên điện thoại */
+  }
+}
+.tht{
+    text-decoration: none;
+}

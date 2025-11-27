@@ -1,0 +1,318 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+  background: #e8f0ff; 
+  font-weight: normal;
+  border-width: 0;
+}
+
+.lesson-content {
+    /* Đảm bảo content có padding và nằm giữa (nếu cần) */
+    padding: 30px 5%; 
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.lesson-card {
+    /* Đây là giải pháp: Thêm lề dưới cho các card bài học */
+    margin-bottom: 25px; /* Điều chỉnh giá trị này theo ý muốn */
+    
+    /* Thiết lập styling cơ bản cho card */
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+}
+ 
+ /* ////////phần đầu trang////////// */
+
+ html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden; /* Ngăn cuộn ngang */
+}
+
+/* ------------------------------------------- */
+/* --- CẤU HÌNH HEADER (.head) --- */
+/* ------------------------------------------- */
+
+.head {
+    /* Đảm bảo dính sát mép trên */
+    position: sticky; /* Hoặc fixed, tùy vào yêu cầu cuộn */
+    top: 0;
+    left: 0;
+    
+    /* Đảm bảo rộng full màn hình */
+    width: 100%; 
+    
+    height: 57px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    
+    /* Đảm bảo nội dung không bị trôi dưới header */
+    z-index: 100; 
+}
+.head-trai{
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    gap: 10px;
+}
+.head-trai-logo{
+    height: 45px;
+    width: 45px;
+    display: flex;
+    align-items: center;
+
+}
+.head-trai-text{
+    font-family: 'Righteous', sans-serif;
+    font-size: 25px;
+    color:#1C3C92 ;
+    opacity: 0.8;
+}
+.head-phai{
+    margin-left: auto;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+.head-phai-text{
+     font-family: 'Poppins', sans-serif;
+    color: #1C3C92;
+    opacity: 0.75;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.head-phai-avata{
+    width: 35px;
+    height: 35px;
+}
+
+
+/* --- 2. MAIN CONTENT (Nội dung bài học) --- */
+.lesson-content {
+  /* Giới hạn chiều rộng và căn giữa các thẻ */
+  max-width: 1028px; 
+  margin: 20px auto;
+  padding: 0 16px; /* Padding cho di động */
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+}
+
+/* --- Kiểu dáng thẻ (CARD) chung --- */
+.lesson-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 4px 4px 10px 0 rgba(0, 0, 0, 0.15);
+  padding: 25px;
+  overflow: hidden;
+}
+
+.lesson-card__title {
+  font-size: 25px;
+  text-align: left; /* (Đổi từ 'center' sang 'left' cho nhất quán) */
+  color: #4963a8;
+  margin: 0 0 20px 0;
+}
+
+/* --- Thẻ 1: Video/Ảnh bài học --- */
+.video-card__player-wrapper {
+  width: 100%;
+  /* Kỹ thuật tạo tỷ lệ khung hình 16:9 */
+  aspect-ratio: 16 / 9; 
+  
+  border-radius: 20px;
+  overflow: hidden;
+  background: #e8f0ff;
+  position: relative;
+  display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.video-card__player-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* --- Thẻ 2: Tóm tắt nội dung --- */
+.summary-card__body p,
+.summary-card__body li {
+  font-size: 15px;
+  font-weight: 700;
+  text-align: left;
+  color: #4963a8;
+  line-height: 1.6;
+}
+.summary-card__body ul {
+  padding-left: 30px;
+  margin: 10px 0;
+}
+
+/* --- Thẻ 3: Trắc nghiệm (Quiz) --- */
+.quiz-form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px; /* Khoảng cách giữa các câu hỏi */
+}
+
+.quiz-question {
+  border: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* Khoảng cách giữa các đáp án */
+}
+
+.quiz-question__text {
+  font-size: 15px;
+  font-weight: 700;
+  color: #4963a8;
+  padding: 0;
+  margin-bottom: 5px;
+}
+
+.quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quiz-option input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  /* Tô màu xanh cho radio button */
+  accent-color: #4963a8;
+}
+
+.quiz-option label {
+  font-size: 15px;
+  font-weight: 700;
+  color: #4963a8;
+  cursor: pointer;
+}
+
+/* --- Thẻ 4: Bài tập --- */
+.assignment-card__body h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #4963a8;
+  margin: 20px 0 8px 0;
+}
+
+.assignment-card__body h3:first-child {
+  margin-top: 0;
+}
+
+.assignment-card__body p,
+.assignment-card__body li {
+  font-size: 15px;
+  font-weight: 700;
+  text-align: left;
+  color: #4963a8;
+  line-height: 1.7;
+}
+
+.assignment-steps {
+  padding-left: 20px; /* Thụt lề cho danh sách số */
+}
+
+/* --- Khối code snippet --- */
+.code-snippet {
+  background: #e8f0ff;
+  border-radius: 10px;
+  padding: 15px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  color: #000;
+  overflow-x: auto; /* Thêm cuộn ngang nếu code quá dài */
+  white-space: pre;
+}
+
+/* --- Nút bấm (Thêm cho Quiz) --- */
+.button {
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  padding: 13px 0;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.button--primary {
+  width: 150px;
+  align-self: flex-start; /* Căn lề trái */
+  background: #1c3c92;
+  color: #fff;
+  border: 0;
+}
+.button--primary:hover {
+  background: #3a5abb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(28, 60, 146, 0.4);
+}
+
+/* CSS CHO KHUNG VIDEO */
+.video-card__player-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* Tỷ lệ 16:9 */
+    height: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #000;
+    margin-bottom: 20px;
+}
+
+.video-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.no-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+
+/* --- RESPONSIVE (Giữ nguyên) --- */
+@media (max-width: 768px) {
+  /* Ẩn menu chữ trên di động */
+  .header-nav ul {
+    display: none;
+  }
+
+  .lesson-card {
+    padding: 20px;
+  }
+}

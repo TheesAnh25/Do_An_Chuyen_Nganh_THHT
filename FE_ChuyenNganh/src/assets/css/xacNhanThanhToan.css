@@ -1,0 +1,388 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: #e8f0ff; 
+  border-width: 0
+}
+ 
+ /* ////////phần đầu trang////////// */
+
+
+ html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden; /* Ngăn cuộn ngang */
+}
+
+/* ------------------------------------------- */
+/* --- CẤU HÌNH HEADER (.head) --- */
+/* ------------------------------------------- */
+
+.head {
+    /* Đảm bảo dính sát mép trên */
+    position: sticky; /* Hoặc fixed, tùy vào yêu cầu cuộn */
+    top: 0;
+    left: 0;
+    
+    /* Đảm bảo rộng full màn hình */
+    width: 100%; 
+    
+    height: 57px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    
+    /* Đảm bảo nội dung không bị trôi dưới header */
+    z-index: 100; 
+}
+.head-trai{
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    gap: 10px;
+}
+.head-trai-logo{
+    height: 45px;
+    width: 45px;
+    display: flex;
+    align-items: center;
+
+}
+.head-trai-text{
+    font-family: 'Righteous', sans-serif;
+    font-size: 25px;
+    color:#1C3C92 ;
+    opacity: 0.8;
+}
+.head-phai{
+    margin-left: auto;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+.head-phai-text{
+     font-family: 'Poppins', sans-serif;
+    color: #1C3C92;
+    opacity: 0.75;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.head-phai-avata{
+    width: 35px;
+    height: 35px;
+}
+
+
+/* --- 2. MAIN CONTENT --- */
+.page-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px 16px 50px 16px; 
+  gap: 20px;
+}
+
+/* Thẻ Xác nhận (Checkout Card) */
+.checkout-card {
+  width: 100%;
+  max-width: 654px; /* Giữ chiều rộng tối đa từ code gốc */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 25px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 4px 4px 10px 0 rgba(0, 0, 0, 0.15);
+
+}
+
+.checkout-card__title {
+  font-size: 25px;
+  color: #4963a8;
+  text-align: center;
+  margin: 0 0 10px 0; /* Thêm khoảng cách dưới */
+}
+
+/* Bảng tóm tắt (ĐÃ LÀM LẠI HOÀN TOÀN) */
+.checkout-summary {
+  width: 100%;
+  border-collapse: collapse; /* Gộp viền bảng */
+  margin-bottom: 10px;
+}
+
+.checkout-summary th,
+.checkout-summary td {
+  padding: 12px 10px;
+  font-size: 15px;
+  text-align: left;
+}
+
+.checkout-summary th {
+  background: #4963a8;
+  color: #fff;
+  font-weight: 700;
+}
+
+.checkout-summary td {
+  color: #4963a8;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Làm cho cột cuối (Giá) căn phải */
+.checkout-summary th:last-child,
+.checkout-summary td:last-child {
+  text-align: right;
+}
+
+/* Bỏ viền của dòng cuối cùng */
+.checkout-summary tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Form Checkbox "Tôi đồng ý" (ĐÃ LÀM LẠI) */
+.form-field--checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.form-field__checkbox {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  /* Tô màu xanh cho checkbox */
+  accent-color: #1c3c92;
+  border-color: #1c3c92; /* (Màu viền cho trình duyệt cũ) */
+}
+
+.form-field__label {
+  font-size: 15px;
+  color: #1c3c92;
+  cursor: pointer;
+}
+
+/* Nút "Thanh toán" (ĐÃ LÀM LẠI) */
+.button {
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  padding: 13px 0;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.button--primary {
+  width: 185px; /* Cho nút rộng 100% */
+  background: #1c3c92;
+  color: #fff;
+  border: 0;
+  margin-left: auto;
+  margin-top: 5px; /* Thêm khoảng cách trên */
+}
+.button--primary:hover {
+  background: #3a5abb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(28, 60, 146, 0.4);
+}
+/* Làm mờ nút nếu checkbox chưa được chọn (cần JS, đây là CSS giả) */
+.button--primary:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+
+.xacNhanThanhToan{
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Nội dung điều khoản (ĐÃ CẤU TRÚC LẠI) */
+.terms-content {
+  width: 95%;
+  margin-top: 15px;
+  /* Thêm thanh cuộn nếu nội dung quá dài */
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #e0e0e0;
+  padding: 15px;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+.terms-content__title {
+  font-size: 20px;
+  color: #4963a8;
+  margin: 0 0 15px 0;
+}
+
+.terms-content h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1c3c92;
+  margin: 15px 0 5px 0;
+}
+
+.terms-content p {
+  font-size: 15px;
+  color: #333; /* (Đổi màu chữ cho dễ đọc) */
+  margin: 0 0 12px 0;
+  line-height: 1.6;
+}
+/* --- CSS XÁC NHẬN THANH TOÁN (xacNhanThanhToan.vue) --- */
+.page-content {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    background-color: #f8f9fa;
+}
+
+.checkout-card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(28, 60, 146, 0.1);
+    padding: 30px;
+    max-width: 800px;
+    width: 100%;
+}
+
+.checkout-card__title {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #1c3c92;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #cad8fd;
+    padding-bottom: 10px;
+}
+
+.checkout-summary {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background-color: #f4f6fb;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.checkout-summary th, .checkout-summary td {
+    padding: 15px;
+    text-align: left;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    color: #4963a8;
+}
+
+.checkout-summary thead th {
+    background-color: #1c3c92;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.xacNhanThanhToan {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+}
+
+.form-field--checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-field__checkbox {
+    width: 20px;
+    height: 20px;
+    min-width: 20px;
+    min-height: 20px;
+    cursor: pointer;
+}
+
+.form-field__label {
+    font-family: "Poppins", sans-serif;
+    color: #1c3c92;
+    font-size: 14px;
+}
+
+.button--primary {
+    background-color: rgba(28, 60, 146, 0.9);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+.button--primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.terms-content {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    max-height: 300px;
+    overflow-y: auto;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #4963a8;
+    font-size: 14px;
+}
+
+.terms-content h3, .terms-content h4 {
+    color: #1c3c92;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Responsive adjustments (chỉ giữ lại phần liên quan đến .xacNhanThanhToan) */
+@media (max-width: 768px) {
+    .xacNhanThanhToan {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  /* Ẩn menu chữ trên di động */
+  .header-nav ul {
+    display: none;
+  }
+}
+
+/* Trên màn hình rất nhỏ, 
+  bảng có thể bị tràn. 
+  Cách xử lý: làm cho nó cuộn ngang.
+*/
+@media (max-width: 480px) {
+  .checkout-summary {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .checkout-card {
+    padding: 15px;
+  }
+}

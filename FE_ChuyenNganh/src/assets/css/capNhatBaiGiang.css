@@ -1,0 +1,309 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color:rgba(232, 240, 255, 1) ;
+    font-family: 'Inter', sans-serif;
+    font-weight: normal;
+}
+ 
+ /* ////////phần đầu trang////////// */
+
+.head{
+    width: 100%;
+    height: 57px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+
+}
+.head-trai{
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    gap: 10px;
+}
+.head-trai-logo{
+    height: 45px;
+    width: 45px;
+    display: flex;
+    align-items: center;
+
+}
+.head-trai-text{
+    font-family: 'Righteous', sans-serif;
+    font-size: 25px;
+    color:#1C3C92 ;
+    opacity: 0.8;
+}
+.head-phai{
+    margin-left: auto;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+.head-phai-text{
+     font-family: 'Poppins', sans-serif;
+    color: #1C3C92;
+    opacity: 0.75;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.head-phai-avata{
+    width: 35px;
+    height: 35px;
+}
+/* --- 2. MAIN CONTENT (Nội dung trang) --- */
+.page-content {
+  max-width: 1028px; 
+  margin: 20px auto;
+  padding: 0 16px 50px 16px; 
+}
+
+
+/* Toàn bộ Form */
+.edit-lesson-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* --- Kiểu dáng thẻ (CARD) chung --- */
+.card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 4px 4px 10px 0 rgba(0, 0, 0, 0.15);
+  padding: 25px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; 
+}
+
+.card__title {
+  font-size: 25px;
+  text-align: left;
+  color: #4963a8;
+  margin: 0;
+}
+
+/* --- Kiểu dáng FORM (Tái sử dụng) --- */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.form-field label {
+  font-size: 16px;
+  font-weight: 700;
+  color: #4963a8;
+  padding-left: 5px; /* Thêm padding nhỏ cho label */
+}
+
+.form-field__input {
+  background: #e8f0ff;
+  border-radius: 10px;
+  padding: 12px 15px; /* Tăng padding cho dễ click */
+  font-size: 15px;
+  font-weight: 700;
+  color: #4963a8;
+  border: 1px solid transparent;
+  width: 850px;
+  font-family: inherit;
+}
+
+.form-field__input1 {
+  background: #e8f0ff;
+  border-radius: 10px;
+  padding: 12px 15px; /* Tăng padding cho dễ click */
+  font-size: 15px;
+  font-weight: 700;
+  color: #4963a8;
+  border: 1px solid transparent;
+  width: 950px;
+  font-family: inherit;
+}
+
+
+.form-field__input::placeholder {
+  color: #4963a8;
+  opacity: 0.7;
+}
+.form-field__input:focus {
+  outline: none;
+  border-color: #4963a8;
+  background: #fff;
+}
+
+.form-field__textarea {
+  min-height: 80px;
+  resize: vertical;
+  width: 950px;
+}
+
+/* --- Thẻ 1: Video Uploader --- */
+.video-uploader {
+  width: 100%;
+  aspect-ratio: 16 / 9; /* Tự động co giãn 16:9 */
+  max-height: 455px; /* Giới hạn chiều cao */
+  border-radius: 20px;
+  background: #c5c5c5;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.video-uploader:hover {
+  background: #aeaeae;
+}
+.video-uploader__input {
+  display: none;
+}
+
+/* --- Thẻ 3: Trắc nghiệm (Quiz) --- */
+.quiz-form-card {
+  gap: 25px; /* Tăng khoảng cách giữa các khối */
+}
+
+.quiz-question-editor {
+  border: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-top: 1px solid #eee;
+  padding-top: 25px;
+}
+.quiz-question-editor:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+.form-field__input--question {
+  background: #fff3e2; /* Màu nền cam cho câu hỏi */
+  width: 950px;
+}
+
+.quiz-options-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+  margin: 0 0 -5px 5px;
+}
+
+.quiz-options-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.quiz-option-editor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+.quiz-option-editor label {
+  font-size: 16px;
+  font-weight: 700;
+  color: #4963a8;
+  cursor: pointer;
+}
+.quiz-option-editor input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: #4963a8;
+}
+.quiz-option-editor .form-field__input {
+  flex-grow: 1; /* Cho ô nhập text chiếm hết không gian */
+}
+
+
+/* --- Thẻ 4: Bài tập --- */
+.form-field__input--code {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 600;
+  background: #f0f4f8; /* Màu nền khác cho code */
+  color: #333;
+}
+.form-field__input--code::placeholder {
+  color: #555;
+  opacity: 0.7;
+}
+
+/* --- NÚT BẤM (Submit/Delete) --- */
+.button {
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  padding: 13px 0;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.button--primary {
+  width: 234px;
+  background: #1c3c92;
+  color: #fff;
+}
+.button--primary:hover {
+  background: #3a5abb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(28, 60, 146, 0.4);
+}
+
+.button--danger {
+  width: 234px;
+  background: #fea930; /* Màu cam/vàng từ code gốc */
+  color: #fff;
+}
+.button--danger:hover {
+  background: #e89a20;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(254, 169, 48, 0.4);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  margin-top: 10px;
+}
+
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  /* Ẩn menu chữ trên di động */
+  .header-nav ul {
+    display: none;
+  }
+  
+  .card {
+    padding: 20px;
+  }
+
+  .quiz-option-editor {
+    flex-wrap: wrap; /* Cho phép radio và input xuống hàng */
+  }
+  
+  .form-actions {
+    gap: 20px;
+  }
+}

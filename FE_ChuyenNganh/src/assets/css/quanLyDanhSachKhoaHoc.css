@@ -1,0 +1,296 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color:rgba(232, 240, 255, 1) ;
+    font-family: 'Inter', sans-serif;
+    font-weight: normal;
+}
+ 
+ /* ////////phần đầu trang////////// */
+
+
+ html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden; /* Ngăn cuộn ngang */
+}
+
+/* ------------------------------------------- */
+/* --- CẤU HÌNH HEADER (.head) --- */
+/* ------------------------------------------- */
+
+.head {
+    /* Đảm bảo dính sát mép trên */
+    position: sticky; /* Hoặc fixed, tùy vào yêu cầu cuộn */
+    top: 0;
+    left: 0;
+    
+    /* Đảm bảo rộng full màn hình */
+    width: 100%; 
+    
+    height: 57px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    
+    /* Đảm bảo nội dung không bị trôi dưới header */
+    z-index: 100; 
+}
+.head-trai{
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    gap: 10px;
+}
+.head-trai-logo{
+    height: 45px;
+    width: 45px;
+    display: flex;
+    align-items: center;
+
+}
+.head-trai-text{
+    font-family: 'Righteous', sans-serif;
+    font-size: 25px;
+    color:#1C3C92 ;
+    opacity: 0.8;
+}
+.head-phai{
+    margin-left: auto;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+.head-phai-text{
+     font-family: 'Poppins', sans-serif;
+    color: #1C3C92;
+    opacity: 0.75;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.head-phai-avata{
+    width: 35px;
+    height: 35px;
+}
+
+
+/* /////////phần quản lý danh sách khóa học////////// */
+
+/* --- 2. MAIN CONTENT (Nội dung chính) --- */
+.main-content {
+  width: 100%;
+  /* (Giữ padding gốc) */
+  padding-top: 58px;
+  padding-bottom: 58px;
+}
+
+.content-container {
+  max-width: 1080px; /* 980px content + 100px padding (50*2) */
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Header của nội dung (Tiêu đề + Nút) */
+.content-header {
+  display: flex;
+  justify-content: space-between; /* Thay thế cho 'gap: 630px' */
+  align-items: center;
+  margin-bottom: 20px; /* (Ước lượng từ padding) */
+}
+
+.content-header__title {
+  font-size: 30px;
+  text-align: left;
+  color: #4963a8;
+  margin: 0;
+}
+
+
+/* --- NÚT BẤM (Thêm/Tái sử dụng) --- */
+.button {
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  padding: 13px 0;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.button--primary {
+  background: #1c3c92;
+  color: #fff;
+  border: 0;
+}
+.button--primary:hover {
+  background: #3a5abb;
+}
+
+/* Nút (+) tròn */
+.button--icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 30px;
+  padding: 0;
+  line-height: 1;
+}
+
+
+/* --- DANH SÁCH KHÓA HỌC (Tái sử dụng) --- */
+.courses-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.courses-category-title {
+  font-size: 20px;
+  text-align: left;
+  color: #4963a8;
+  margin: 16px 0 0 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 20px;
+}
+
+/* Kiểu dáng chung cho mỗi thẻ */
+.course-card {
+  height: 250px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 4px 4px 10px 0 rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+}
+
+/* Màu nền riêng */
+.course-card--html {
+  background: linear-gradient(to left, rgba(45, 171, 230, 0.1) 0%, rgba(240, 102, 39, 0.1) 103.53%);
+}
+.course-card--js {
+  background: rgba(229, 209, 48, 0.05);
+}
+.course-card--php {
+  background: rgba(88, 55, 159, 0.08);
+}
+.course-card--mysql {
+  background: rgba(20, 123, 186, 0.1);
+}
+
+.course-card__image {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.course-card__text {
+  flex-grow: 1;
+}
+
+.course-card__title {
+  font-size: 20px;
+  text-align: left;
+  color: #111827;
+  margin: 0 0 8px 0;
+}
+
+.course-card__description {
+  font-size: 15px;
+  text-align: left;
+  color: rgba(0, 0, 0, 0.6);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.course-card__button {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #4963a8;
+  color: #fff;
+  font-size: 25px;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-card__button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(73, 99, 168, 0.4);
+}
+
+
+/* --- RESPONSIVE --- */
+
+@media (max-width: 992px) {
+  .course-grid {
+    /* Chuyển 2 cột thành 1 cột */
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Ẩn menu chữ trên di động */
+  .header-nav ul {
+    display: none;
+  }
+
+  .main-content {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  /* Xếp tiêu đề và nút (+) chồng lên nhau */
+  .content-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .course-card {
+    /* Xếp thẻ co giãn trên di động */
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .course-card__text,
+  .course-card__title,
+  .course-card__description {
+    text-align: center;
+  }
+  
+  .course-card__description {
+    margin-bottom: 20px;
+  }
+
+  .course-card__button {
+    position: static; /* Bỏ position absolute cho nút */
+  }
+}

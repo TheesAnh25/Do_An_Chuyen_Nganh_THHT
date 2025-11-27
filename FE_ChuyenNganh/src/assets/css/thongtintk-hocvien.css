@@ -1,0 +1,223 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* Chuyển nền xanh ra body */
+  background: #e8f0ff;
+}
+ 
+ /* ////////phần đầu trang////////// */
+
+ html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden; /* Ngăn cuộn ngang */
+}
+
+/* ------------------------------------------- */
+/* --- CẤU HÌNH HEADER (.head) --- */
+/* ------------------------------------------- */
+
+.head {
+    /* Đảm bảo dính sát mép trên */
+    position: sticky; /* Hoặc fixed, tùy vào yêu cầu cuộn */
+    top: 0;
+    left: 0;
+    
+    /* Đảm bảo rộng full màn hình */
+    width: 100%; 
+    
+    height: 57px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    
+    /* Đảm bảo nội dung không bị trôi dưới header */
+    z-index: 100; 
+}
+.head-trai{
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    gap: 10px;
+}
+.head-trai-logo{
+    height: 45px;
+    width: 45px;
+    display: flex;
+    align-items: center;
+
+}
+.head-trai-text{
+    font-family: 'Righteous', sans-serif;
+    font-size: 25px;
+    color:#1C3C92 ;
+    opacity: 0.8;
+}
+.head-phai{
+    margin-left: auto;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+.head-phai-text{
+     font-family: 'Poppins', sans-serif;
+    color: #1C3C92;
+    opacity: 0.75;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.head-phai-avata{
+    width: 35px;
+    height: 35px;
+}
+
+
+
+
+
+/* --- 2. MAIN CONTENT --- */
+.page-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px 16px 50px 16px; 
+  gap: 20px;
+}
+
+/* Thẻ thông tin cá nhân */
+.user-profile-card {
+  width: 100%;
+  max-width: 654px; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 25px;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 4px 4px 10px 0 rgba(0, 0, 0, 0.15);
+}
+
+.user-profile-card__avatar {
+  width: 150px;
+  height: 150px; 
+  border-radius: 50%; 
+  object-fit: cover;
+}
+
+.user-profile-card__name {
+  font-size: 25px;
+  color: #4963a8;
+  margin: 0;
+}
+
+/* Form hiển thị thông tin */
+.user-profile-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Khoảng cách giữa các trường */
+}
+
+.form-field {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* Khoảng cách giữa label và input */
+}
+
+.form-field__label {
+  font-size: 18px;
+  font-weight: 700;
+  color: #4963a8;
+  text-align: left;
+  cursor: pointer; /* Thay đổi con trỏ khi di vào label */
+}
+
+/* === THAY ĐỔI CHÍNH ===
+  Định kiểu cho các ô INPUT và TEXTAREA
+*/
+.form-field__input {
+  /* Giữ kiểu dáng của div cũ */
+  background: rgba(209, 204, 234, 0.25);
+  border-radius: 20px;
+  padding: 10px 15px;
+  font-size: 15px;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.75);
+  min-height: 40px; 
+  
+  /* Đồng bộ font chữ với cả trang */
+  font-family: inherit;
+  
+  /* Reset border mặc định của input */
+  border: 1px solid transparent; 
+  width: 100%;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+/* Class riêng cho textarea */
+.form-field__textarea {
+  min-height: 83px;
+  resize: vertical; /* Cho phép người dùng kéo giãn chiều cao */
+}
+
+/* Hiệu ứng khi người dùng click vào ô input */
+.form-field__input:focus {
+  outline: none;
+  border-color: #4963a8; /* Hiển thị viền xanh */
+  background-color: rgba(209, 204, 234, 0.1); /* Làm nền nhạt hơn */
+}
+
+
+/* === NÚT BẤM (Đã thêm) ===
+  Định kiểu cho nút "Cập nhật thông tin"
+*/
+.button {
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  padding: 13px 0;
+  transition: all 0.2s ease;
+  cursor: pointer; /* Đổi con trỏ thành hình bàn tay */
+}
+
+.button--primary {
+  width: 100%; /* Cho nút rộng 100% trong form */
+  background: #1c3c92;
+  color: #fff;
+  border: 0;
+}
+.button--primary:hover {
+  background: #3a5abb;
+  transform: translateY(-2px); /* Tạo hiệu ứng hơi nhấc lên */
+  box-shadow: 0 4px 10px rgba(28, 60, 146, 0.4);
+}
+
+
+/* --- RESPONSIVE (Giữ nguyên) --- */
+@media (max-width: 768px) {
+  /* Ẩn menu chữ trên di động */
+  .header-nav ul {
+    display: none;
+  }
+  
+  .header-container {
+    justify-content: space-between;
+  }
+
+  .user-profile-card__avatar {
+    width: 120px;
+    height: 120px;
+  }
+}

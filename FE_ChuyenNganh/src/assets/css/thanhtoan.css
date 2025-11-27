@@ -1,0 +1,299 @@
+body{
+    margin: 0;
+    padding: 0;
+        background-color:rgba(232, 240, 255, 1) ;
+    font-family: 'Inter', sans-serif;
+    font-weight: normal;
+}
+ 
+ /* ////////phần đầu trang////////// */
+
+ html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden; /* Ngăn cuộn ngang */
+}
+
+/* ------------------------------------------- */
+/* --- CẤU HÌNH HEADER (.head) --- */
+/* ------------------------------------------- */
+
+.head {
+    /* Đảm bảo dính sát mép trên */
+    position: sticky; /* Hoặc fixed, tùy vào yêu cầu cuộn */
+    top: 0;
+    left: 0;
+    
+    /* Đảm bảo rộng full màn hình */
+    width: 100%; 
+    
+    height: 57px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    
+    /* Đảm bảo nội dung không bị trôi dưới header */
+    z-index: 100; 
+}
+.head-trai{
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    gap: 10px;
+}
+.head-trai-logo{
+    height: 45px;
+    width: 45px;
+    display: flex;
+    align-items: center;
+
+}
+.head-trai-text{
+    font-family: 'Righteous', sans-serif;
+    font-size: 25px;
+    color:#1C3C92 ;
+    opacity: 0.8;
+}
+.head-phai{
+    margin-left: auto;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+.head-phai-text{
+     font-family: 'Poppins', sans-serif;
+    color: #1C3C92;
+    opacity: 0.75;
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.head-phai-avata{
+    width: 35px;
+    height: 35px;
+}
+
+/* --- CSS TRANG THANH TOÁN QR (thanhToan.vue) --- */
+.page-content {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    background-color: #f8f9fa;
+}
+
+.checkout-container {
+    display: flex;
+    gap: 30px;
+    max-width: 900px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.order-summary-card, .qr-card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(28, 60, 146, 0.1);
+    padding: 30px;
+    width: 50%;
+}
+
+.card__title {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #1c3c92;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #cad8fd;
+    padding-bottom: 10px;
+}
+
+.order-details-list {
+    list-style: none;
+    padding: 0;
+}
+
+.order-details-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px dashed #e2e8f0;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+}
+
+.detail-key {
+    color: #4963a8;
+}
+
+.detail-value {
+    color: #1c3c92;
+    font-weight: bold;
+}
+
+.qr-card {
+    text-align: center;
+}
+
+.qr-card__image {
+    width: 250px;
+    height: 250px;
+    margin: 20px auto;
+    border: 5px solid #1c3c92;
+    border-radius: 5px;
+}
+
+.qr-card .card__title span {
+    display: block;
+    line-height: 1.2;
+}
+
+.qr-card .card__title {
+    margin-bottom: 10px;
+}
+
+.button--primary {
+    background-color: rgba(28, 60, 146, 0.9);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, opacity 0.3s;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .checkout-container {
+        flex-direction: column;
+    }
+    .order-summary-card, .qr-card {
+        width: 100%;
+    }
+}
+
+
+
+/* ///////////phần thanh toán////////// */
+
+
+/* --- 2. MAIN CONTENT (Nội dung trang) --- */
+.page-content {
+  width: 100%;
+}
+
+.checkout-container {
+  /* Căn giữa 2 thẻ và cho phép chúng co giãn */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Căn thẻ trên cùng */
+  flex-wrap: wrap; /* Cho phép xuống hàng trên di động */
+  gap: 30px; /* Khoảng cách giữa 2 thẻ */
+  
+  /* Giới hạn chiều rộng và căn giữa */
+  max-width: 1028px;
+  margin: 0 auto;
+  padding: 50px 20px; /* (Giữ padding gốc) */
+}
+
+/* --- Kiểu dáng thẻ (CARD) chung --- */
+.card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 4px 4px 10px 0 rgba(0, 0, 0, 0.15);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card__title {
+  font-size: 23px;
+  text-align: center;
+  color: #4963a8;
+  margin: 0 0 25px 0;
+}
+
+/* --- Thẻ 1: Thông tin đơn hàng --- */
+.order-summary-card {
+  width: 100%;
+  max-width: 350px; /* Cho thẻ bên trái một kích thước hợp lý */
+  gap: 15px;
+}
+
+/* Danh sách thông tin (ĐÃ LÀM LẠI) */
+.order-details-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* Khoảng cách giữa các hàng */
+}
+
+.order-details-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* Khoảng cách giữa key và value */
+}
+
+.detail-key {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  background: #4963a8;
+  padding: 9px 10px;
+  border-radius: 5px;
+}
+
+.detail-value {
+  font-size: 15px;
+  font-weight: 700;
+  color: #4963a8;
+  padding: 0 10px; /* Thêm padding cho value */
+}
+
+
+/* --- Thẻ 2: Quét mã QR --- */
+.qr-card {
+  width: 100%;
+  max-width: 450px; /* Cho thẻ bên phải một kích thước hợp lý */
+  align-items: center;
+}
+
+.qr-card .card__title span {
+  display: block; /* Cho phép tiêu đề xuống hàng */
+}
+
+.qr-card__image {
+  width: 100%;
+  max-width: 363px;
+  height: auto; /* Chiều cao tự động theo tỷ lệ */
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  /* Ẩn menu chữ trên di động */
+  .header-nav ul {
+    display: none;
+  }
+
+  .checkout-container {
+    padding: 20px; /* Giảm padding trên di động */
+    gap: 20px;
+  }
+
+  /* Đặt 2 thẻ 100% chiều rộng, chúng sẽ tự xếp chồng lên */
+  .order-summary-card,
+  .qr-card {
+    max-width: 100%;
+  }
+}
